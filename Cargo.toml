@@ -8,7 +8,8 @@ resolver = "2"
 [workspace.package]
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/brimigs/anchor-litesvm"
+repository = "https://github.com/solana-foundation/anchor-litesvm"
+homepage = "https://github.com/solana-foundation/anchor-litesvm"
 keywords = ["solana", "anchor", "litesvm", "testing", "blockchain"]
 
 [workspace.dependencies]
