@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-07
+
+### Changed
+
+- Repository moved to https://github.com/solana-foundation/anchor-litesvm. Crate
+  metadata (`repository`, `homepage`) now points to the new location. `anchor-litesvm`
+  has no code changes in this release.
+
 ### Added
 
 - `litesvm-utils`: four timestamp-based helpers on the `TestHelpers` trait for
