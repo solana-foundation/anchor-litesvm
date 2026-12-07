@@ -110,10 +110,10 @@
 //!
 //! ## Documentation
 //!
-//! - [Quick Start Guide](https://github.com/brimigs/anchor-litesvm/blob/main/docs/QUICK_START.md)
-//! - [API Reference](https://github.com/brimigs/anchor-litesvm/blob/main/docs/API_REFERENCE.md)
-//! - [Migration Guide](https://github.com/brimigs/anchor-litesvm/blob/main/docs/MIGRATION.md)
-//! - [Examples](https://github.com/brimigs/anchor-litesvm/tree/main/examples)
+//! - [Quick Start Guide](https://github.com/solana-foundation/anchor-litesvm/blob/main/docs/QUICK_START.md)
+//! - [API Reference](https://github.com/solana-foundation/anchor-litesvm/blob/main/docs/API_REFERENCE.md)
+//! - [Migration Guide](https://github.com/solana-foundation/anchor-litesvm/blob/main/docs/MIGRATION.md)
+//! - [Examples](https://github.com/solana-foundation/anchor-litesvm/tree/main/examples)
 //!
 //! ## Modules
 //!
